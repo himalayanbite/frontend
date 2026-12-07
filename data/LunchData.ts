@@ -3,7 +3,7 @@ import { LunchDay } from "@/types/Lunch.type";
 export const lunchData: LunchDay[] = [
   {
     day: "maanantai",
-    label: "Maanantai 30.11.2026",
+    label: "Maanantai",
     items: [
       {
         name: "CLOSED",
@@ -12,40 +12,74 @@ export const lunchData: LunchDay[] = [
   },
   {
     day: "tiistai",
-    label: "Tiistai 01.12.2026",
+    label: "Tiistai 08.12",
     items: [
       {
-        name: "Tom-yum-rapukeitto (M.G)",
+        name: "Paahdettu paprika-juusto-keitto (L.G)",
       },
       {
-        name: "Swadilo Chicken (L.G.VS+sis.pähkinää)",
+        name: "Butter Chicken (L.G.VS+sis.pähkinää)",
         description:
-          "Tandoorimarinoituja kananrintapaloja tomaatti-juusto-kermakastikkeessa.",
+          "Tandoorimarinoituja kananrintafileitä cashewpähkinä-voi-kermakastikkeessa.",
       },
       {
-        name: "Pork Red Curry (M.G.VS)",
+        name: "Lamb Masala (L.G.VS)",
         description:
-          "Yrteillä ja mausteilla marinoitua grillattua porsaanlihaa kookosmaitopohjaisessa currykastikkeessa.",
+          "Lammaspaloja, valkosipulia, tuoretta korianteria ja tuoretta chiliä masalakastikkeessa.",
       },
       {
-        name: "Vegetable Pakauda (VE.G)",
+        name: "Aloo-gobi tofu (VE.G.VS)",
+        description:
+          "Paistettua perunaa, kukkakaalia ja tofua jeerakuminaa sisältävässä masalakastikkeessa.",
+      },
+      {
+        name: "Vegetable Pakauda (M.G)",
         description:
           "Rapeaksi friteerattuja kasviksia maustetussa kikhernejauhotaikinassa.",
       },
       {
-        name: "Nepalilainen Butter Tofu kasviksilla ja korianterilla (VE.G.VS)",
-      },
-      {
-        name: "Minttu-suklaamousse (L.G)",
+        name: "Vadelma Mascarpone mousse (L.G)",
       },
     ],
   },
   {
     day: "keskiviikko",
-    label: "Keskiviikko 02.12.2026",
+    label: "Keskiviikko 09.12",
     items: [
       {
-        name: "Palsternakkasosekeitto (L.G)",
+        name: "Kermainen lohikeitto (L.G)",
+      },
+      {
+        name: "Mango Chicken (L.G.VS)",
+        description:
+          "Kanaa täyteläisessä mango- ja kookoscurry-kastikkeessa.",
+      },
+      {
+        name: "Pork Chili (M.G.VS)",
+        description:
+          "Inkiväärillä ja valkosipulilla marinoitua grillattua porsaanlihaa paprikan ja sipulin kanssa tomaatti-soijakastikkeessa.",
+      },
+      {
+        name: "Vegetable Jalfrezi ja soijapalat (VE.G)",
+        description:
+          "Mausteinen kasviscurry ja soijapaloja tomaatti-paprikakastikkeessa.",
+      },
+      {
+        name: "Fish Pakauda (M.G.VS)",
+        description:
+          "Rapeaksi friteerattua pangasiuskalaa maustetussa kikhernejauhotaikinassa.",
+      },
+      {
+        name: "Banoffee Pie (L)",
+      },
+    ],
+  },
+  {
+    day: "torstai",
+    label: "Torstai 10.12",
+    items: [
+      {
+        name: "Hernekeitto (M.G)",
       },
       {
         name: "Butter Chicken (L.G.VS+sis.pähkinää)",
@@ -53,48 +87,17 @@ export const lunchData: LunchDay[] = [
           "Tandoorimarinoituja kananrintapaloja cashewpähkinä-voi-kermakastikkeessa.",
       },
       {
-        name: "Swadilo Meat Kofta (L.G.VS+sis.pähkinää)",
+        name: "Chili Meat Kofta (M.G.VS)",
         description:
-          "Lampaan- ja possunjauhelihapyöryköitä cashewpähkinä-tomaatti-juusto-kermakastikkeessa.",
+          "Lampaan- ja possunjauhelihaa, paprikaa, chiliä ja tuoretta korianteria tomaatti-valkosipulikastikkeessa.",
       },
       {
-        name: "Chicken Wings (M.G.VS)",
-        description:
-          "Grillattuja kanansiipiä, maustettu inkiväärillä, valkosipulilla ja soijakastikkeella.",
-      },
-      {
-        name: "Tandoorimarinoidut kasvikset ja tofu (VE.G.VS)",
-      },
-      {
-        name: "Omena-crumble (L)",
-        description: "Vaniljakastike (L.G).",
-      },
-    ],
-  },
-  {
-    day: "torstai",
-    label: "Torstai 03.12.2026",
-    items: [
-      {
-        name: "Hernekeitto (M.G)",
-      },
-      {
-        name: "Chicken Tikka (L.G.VS)",
-        description:
-          "Tandoorimarinoitua kanafileetä.",
-      },
-      {
-        name: "Pork Chili (M.G.VS)",
-        description:
-          "Inkiväärillä ja valkosipulilla marinoitua grillattua porsaanlihaa, paprikaa ja sipulia tomaatti-soijakastikkeessa.",
+        name: "Kurpitsa- ja tofua kookos-kermakastikkeessa (VE.G.VS)",
       },
       {
         name: "Onion Bhajia (sipulipakora) (VE.G)",
         description:
-          "Rapeaksi friteerattua sipulia kikhernejauhotaikinassa.",
-      },
-      {
-        name: "Nepalilaistyylisesti wokatut kasvikset ja tofu (VE.G.VS)",
+          "Paneroitua sipulia kikhernetaikinassa.",
       },
       {
         name: "Talon letut (L)",
@@ -105,33 +108,33 @@ export const lunchData: LunchDay[] = [
   },
   {
     day: "perjantai",
-    label: "Perjantai 04.12.2026",
+    label: "Perjantai 11.12",
     items: [
       {
-        name: "Lohikeitto (L.G)",
+        name: "Juuressosekeitto (L.G)",
       },
       {
-        name: "Chicken Tikka Masala (L.G.VS)",
+        name: "Chicken Karahi (L.G.VS)",
         description:
-          "Mausteilla, yrteillä ja jogurtilla marinoitua tandoorikanaa masalakastikkeessa.",
+          "Tandoorimarinoituja kananrintapaloja, paprikaa ja sipulia curry-kermakastikkeessa.",
       },
       {
-        name: "Lamb Vindaloo (L.G.VS)",
+        name: "Pork Tikka Masala (L.G.VS)",
         description:
-          "Lampaanlihapaloja, paistettua perunaa, valkosipulia, tuoretta korianteria ja chiliä vindalookastikkeessa.",
+          "Tandoorimarinoituja possupaloja masalakastikkeessa.",
       },
       {
-        name: "Fish Pakauda (M.G.VS)",
+        name: "Dal-makhani tofulla (VE.G.VS)",
         description:
-          "Rapeaksi friteerattua pangasiuskalaa maustetussa kikhernejauhotaikinassa.",
+          "Linssejä, paistettua sipulia ja valkosipulia tomaattikastikkeessa.",
       },
       {
-        name: "Mushroom Tofu Chili (VE.G.VS)",
+        name: "Kukkakaali ja parsakaali Pakauda (VE.G.VS)",
         description:
-          "Inkiväärillä ja valkosipulilla maustettuja paistettuja sieniä, tofua, paprikaa ja sipulia tomaatti-soijakastikkeessa.",
+          "Rapeaksi friteerattua kukkakaalia ja parsakaalia maustetussa kikhernejauhotaikinassa.",
       },
       {
-        name: "Snickers-mousse (L.G+sis.pähkinää)",
+        name: "Lämmin omenapiirakka ja vaniljakastike (L)",
       },
     ],
   },
