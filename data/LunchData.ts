@@ -3,7 +3,7 @@ import { LunchDay } from "@/types/Lunch.type";
 export const lunchData: LunchDay[] = [
   {
     day: "maanantai",
-    label: "Maanantai",
+    label: "Maanantai 14.12",
     items: [
       {
         name: "CLOSED",
@@ -12,47 +12,15 @@ export const lunchData: LunchDay[] = [
   },
   {
     day: "tiistai",
-    label: "Tiistai 08.12",
+    label: "Tiistai 15.12",
     items: [
       {
-        name: "Paahdettu paprika-juusto-keitto (L.G)",
+        name: "Tom-yum-kanakeitto (M.G)",
       },
       {
         name: "Butter Chicken (L.G.VS+sis.pähkinää)",
         description:
-          "Tandoorimarinoituja kananrintafileitä cashewpähkinä-voi-kermakastikkeessa.",
-      },
-      {
-        name: "Lamb Masala (L.G.VS)",
-        description:
-          "Lammaspaloja, valkosipulia, tuoretta korianteria ja tuoretta chiliä masalakastikkeessa.",
-      },
-      {
-        name: "Aloo-gobi tofu (VE.G.VS)",
-        description:
-          "Paistettua perunaa, kukkakaalia ja tofua jeerakuminaa sisältävässä masalakastikkeessa.",
-      },
-      {
-        name: "Vegetable Pakauda (M.G)",
-        description:
-          "Rapeaksi friteerattuja kasviksia maustetussa kikhernejauhotaikinassa.",
-      },
-      {
-        name: "Vadelma Mascarpone mousse (L.G)",
-      },
-    ],
-  },
-  {
-    day: "keskiviikko",
-    label: "Keskiviikko 09.12",
-    items: [
-      {
-        name: "Kermainen lohikeitto (L.G)",
-      },
-      {
-        name: "Mango Chicken (L.G.VS)",
-        description:
-          "Kanaa täyteläisessä mango- ja kookoscurry-kastikkeessa.",
+          "Tandoorimarinoituja kanan rintapaloja tomaatti-juusto-kermakastikkeessa.",
       },
       {
         name: "Pork Chili (M.G.VS)",
@@ -60,23 +28,51 @@ export const lunchData: LunchDay[] = [
           "Inkiväärillä ja valkosipulilla marinoitua grillattua porsaanlihaa paprikan ja sipulin kanssa tomaatti-soijakastikkeessa.",
       },
       {
-        name: "Vegetable Jalfrezi ja soijapalat (VE.G)",
+        name: "Kukkakaali ja parsakaali Pakauda (VE.G.VS)",
         description:
-          "Mausteinen kasviscurry ja soijapaloja tomaatti-paprikakastikkeessa.",
+          "Rapeaksi friteerattuja kukkakaalia ja parsakaalia maustetussa kikhernejauhotaikinassa.",
       },
       {
-        name: "Fish Pakauda (M.G.VS)",
-        description:
-          "Rapeaksi friteerattua pangasiuskalaa maustetussa kikhernejauhotaikinassa.",
+        name: "Grillatut kasvikset ja tofu sweet-chilikastikkeella (VE.G.VS)",
       },
       {
-        name: "Banoffee Pie (L)",
+        name: "Mango-passion mousse (L.G)",
+      },
+    ],
+  },
+  {
+    day: "keskiviikko",
+    label: "Keskiviikko 16.12",
+    items: [
+      {
+        name: "Tomaatti-Koskenlaskija-juustokeitto (L.G)",
+      },
+      {
+        name: "Lamb Tikka Masala (L.G.VS)",
+        description:
+          "Tandoorimarinoituja lampaanpaloja täyteläisessä masalakastikkeessa.",
+      },
+      {
+        name: "Garlic Chicken (L.G.VS)",
+        description:
+          "Tandoorimarinoituja kananrintapaloja valkosipuli-currykastikkeessa.",
+      },
+      {
+        name: "Nepalilaistyylisesti wokatut kasvikset ja tofu (VE.G.VS)",
+      },
+      {
+        name: "Onion Bhajia (sipulipakora) (VE.G)",
+        description:
+          "Paneroitua sipulia kikhernetaikinassa.",
+      },
+      {
+        name: "Karamelli-päärynä-piparkakkumousse (L)",
       },
     ],
   },
   {
     day: "torstai",
-    label: "Torstai 10.12",
+    label: "Torstai 17.12",
     items: [
       {
         name: "Hernekeitto (M.G)",
@@ -87,54 +83,48 @@ export const lunchData: LunchDay[] = [
           "Tandoorimarinoituja kananrintapaloja cashewpähkinä-voi-kermakastikkeessa.",
       },
       {
-        name: "Chili Meat Kofta (M.G.VS)",
+        name: "Swadilo Meatkofta (L.G.VS)",
         description:
-          "Lampaan- ja possunjauhelihaa, paprikaa, chiliä ja tuoretta korianteria tomaatti-valkosipulikastikkeessa.",
+          "Lampaan- ja possupyöryköitä tomaatti-juusto-kermakastikkeessa.",
       },
       {
-        name: "Kurpitsa- ja tofua kookos-kermakastikkeessa (VE.G.VS)",
+        name: "Tandoorimarinoidut grillatut kasvikset ja tofu (VE.G.VS)",
       },
       {
-        name: "Onion Bhajia (sipulipakora) (VE.G)",
-        description:
-          "Paneroitua sipulia kikhernetaikinassa.",
+        name: "Vegetable Samosa (VE.G.VS)",
       },
       {
         name: "Talon letut (L)",
         description:
-          "Mansikkahillo (Vegan.G), vaniljavaahto (L.G).",
+          "Mansikkahillolla (Vegan.G) ja vaniljavaahdolla (L.G).",
       },
     ],
   },
   {
     day: "perjantai",
-    label: "Perjantai 11.12",
+    label: "Perjantai 18.12",
     items: [
       {
-        name: "Juuressosekeitto (L.G)",
+        name: "Bataattisosekeitto (L.G)",
       },
       {
-        name: "Chicken Karahi (L.G.VS)",
+        name: "Chicken Tikka Masala (L.G.VS)",
         description:
-          "Tandoorimarinoituja kananrintapaloja, paprikaa ja sipulia curry-kermakastikkeessa.",
+          "Tandoorimarinoituja kananrintapaloja masalakastikkeessa.",
       },
       {
-        name: "Pork Tikka Masala (L.G.VS)",
+        name: "Pork Red Curry (M.G.VS)",
         description:
-          "Tandoorimarinoituja possupaloja masalakastikkeessa.",
+          "Yrteillä ja mausteilla marinoitua ja grillattua porsaanlihaa kookosmaidolla ja currykastikkeessa.",
       },
       {
-        name: "Dal-makhani tofulla (VE.G.VS)",
-        description:
-          "Linssejä, paistettua sipulia ja valkosipulia tomaattikastikkeessa.",
+        name: "Nepalilainen Butter Tofu kasviksilla ja korianterilla (VE.G.VS)",
       },
       {
-        name: "Kukkakaali ja parsakaali Pakauda (VE.G.VS)",
-        description:
-          "Rapeaksi friteerattua kukkakaalia ja parsakaalia maustetussa kikhernejauhotaikinassa.",
+        name: "Aasialainen kana-nuudelipaistos (M+VS)",
       },
       {
-        name: "Lämmin omenapiirakka ja vaniljakastike (L)",
+        name: "Talon tiramisu (L)",
       },
     ],
   },
