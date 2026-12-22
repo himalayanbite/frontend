@@ -79,7 +79,7 @@ export const lunchData: LunchDay[] = [
       {
         name: "Ravintolamme on suljettu joulun ja uudenvuoden ajan.",
         description:
-          "Hyvää joulua ja onnellista uutta vuotta 2028! 🎄❤️ (Suljettu 24.12.2027–3.1.2028.)",
+          "Hyvää joulua ja onnellista uutta vuotta 2028! 🎄❤️ (Suljettu 24.12.2026–3.1.2027.)",
       },
     ],
   },
@@ -90,7 +90,7 @@ export const lunchData: LunchDay[] = [
       {
         name: "Ravintolamme on suljettu.",
         description:
-          "Olemme joululomalla 24.12.2027–3.1.2028. Hyvää joulua ja onnellista uutta vuotta 2028! 🎄❤️",
+          "Olemme joululomalla 24.12.2026–3.1.2027. Hyvää joulua ja onnellista uutta vuotta 2027! 🎄❤️",
       },
     ],
   },
