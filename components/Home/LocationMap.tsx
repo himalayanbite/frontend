@@ -96,13 +96,31 @@ const LocationMap = () => {
                 <p className="text-sm font-medium text-emerald-600 uppercase tracking-wider mb-3">
                   Avoinna
                 </p>
-                <div className="flex justify-between items-center border-b border-gray-100 pb-2">
+                {/* <div className="flex justify-between items-center border-b border-gray-100 pb-2">
                     <span className="text-gray-700">Maanantai</span>
                     <span className="font-medium text-red-600">
                      Closed
                     </span>
-                  </div>
-                <div className="space-y-3">
+                  </div> */}
+                       {/* TODAY'S CLOSING TIME */}
+                <div className="flex justify-between items-center border-b border-gray-100 pb-3">
+                  <span className="text-gray-700">Tänään</span>
+                  <span className="font-semibold text-red-600">
+                    Suljemme klo 14:30
+                  </span>
+                </div>
+
+                {/* TEMPORARY CLOSURE NOTICE */}
+                <div className="mt-4 p-4 bg-amber-50 rounded-lg border border-amber-200">
+                  <p className="font-semibold text-amber-800">
+                    Ravintola on suljettu 4.1.2027 asti.
+                  </p>
+
+                  <p className="text-sm text-amber-700 mt-1">
+                    Avaamme jälleen 4.1.2027.
+                  </p>
+                </div>
+                {/* <div className="space-y-3">
                   <div className="flex justify-between items-center border-b border-gray-100 pb-2">
                     <span className="text-gray-700">Tiistai - Perjantai</span>
                     <span className="font-medium text-gray-900">
@@ -127,7 +145,7 @@ const LocationMap = () => {
                       12:00 - 18:00
                     </span>
                   </div>
-                </div>
+                </div> */}
                 <p className="text-sm text-emerald-600 mt-4 flex items-center gap-1">
                   <span className="inline-block w-1.5 h-1.5 bg-emerald-500 rounded-full"></span>
                   Keittiö sulkeutuu 30 minuuttia ennen sulkemisaikaa
