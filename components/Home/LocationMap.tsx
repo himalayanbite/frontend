@@ -113,7 +113,7 @@ const LocationMap = () => {
                 {/* TEMPORARY CLOSURE NOTICE */}
                 <div className="mt-4 p-4 bg-amber-50 rounded-lg border border-amber-200">
                   <p className="font-semibold text-amber-800">
-                    Ravintola on suljettu 4.1.2027 asti.
+                    Ravintola on suljettu 3.1.2027 asti.
                   </p>
 
                   <p className="text-sm text-amber-700 mt-1">
