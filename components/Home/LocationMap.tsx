@@ -103,12 +103,12 @@ const LocationMap = () => {
                     </span>
                   </div> */}
                        {/* TODAY'S CLOSING TIME */}
-                <div className="flex justify-between items-center border-b border-gray-100 pb-3">
+                {/* <div className="flex justify-between items-center border-b border-gray-100 pb-3">
                   <span className="text-gray-700">Tänään</span>
                   <span className="font-semibold text-red-600">
                     Suljemme klo 14:30
                   </span>
-                </div>
+                </div> */}
 
                 {/* TEMPORARY CLOSURE NOTICE */}
                 <div className="mt-4 p-4 bg-amber-50 rounded-lg border border-amber-200">
